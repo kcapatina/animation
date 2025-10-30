@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untitled Document</title>
+<link href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&family=Modak&family=Rubik+Vinyl&display=swap" rel="stylesheet">
+<style>
+.andika-regular {
+  font-family: "Andika", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+    } body {
+    background: aliceblue;
+    } h1 {
+    font: 40pt/1.0em Andika;
+    text-align: center;
+    color: steelblue;
+    } #page {
+        width: 1200px;
+        height: auto;
+        border: 1px solid dimgray;
+        box-shadow: 2px 3px 6px gray;
+        margin: 0 auto; 
+    } main {
+        width: 100%;
+        margin: 36px auto; 
+    } #bg {
+        width: 750px;
+        height: 300px;
+        margin: 0 auto;
+        background: url("background.png");
+        overflow: hidden;
+        margin-bottom: 50px;
+    } #shotaro {
+        width: auto;
+        height: 110px;
+        z-index: 2;
+        position: relative;
+        top: 110px;
+        left: 10px;
+        animation-name: letsgo;
+        animation-duration: 3s;
+        animation-fill-mode: forwards;
+        animation-play-state: paused;
+    } button {
+        width: 50px;
+        height: 50px;
+        background: pink;
+        border-radius: 50%;
+        top: 10px;
+        position: relative;
+        left: 10px;
+        display: block;
+        cursor: pointer;
+    } @keyframes letsgo {
+        0% {left: 10px;}
+        100% {left: 120vw;}
+    }
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <header>
+            <img src="background2.jpg" />
+            <h1>Click to help Shotaro explore!</h1>
+        </header>
+       
+    <div id="bg">
+        <button onClick="document.getElementById('shotaro').style.animationPlayState='running';">Go!</button>
+        <img id="shotaro" src="shotaro.png" />
+    </div>
+    
+    
+</>
+</html>
